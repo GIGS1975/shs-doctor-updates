@@ -1,0 +1,181 @@
+WEBVTT
+
+00:00:04.014 --> 00:00:06.223
+A few days have passed since we changed
+
+00:00:06.223 --> 00:00:07.922
+the coffee machine's settings.
+
+00:00:07.922 --> 00:00:08.601
+Did it help?
+
+00:00:08.601 --> 00:00:10.243
+The Trends page answers that.
+
+00:00:10.696 --> 00:00:14.304
+First, a fresh measurement of the HC3's own load.
+
+00:00:14.304 --> 00:00:17.397
+Measure now watches it for five minutes on
+
+00:00:17.397 --> 00:00:19.606
+a real HC3; in this film, one.
+
+00:00:19.606 --> 00:00:20.637
+It only reads.
+
+00:00:21.093 --> 00:00:22.467
+No need to wait for it:
+
+00:00:22.467 --> 00:00:24.974
+you can keep working, even on other pages.
+
+00:00:24.974 --> 00:00:27.720
+The top bar says how long it still runs, and a
+
+00:00:27.720 --> 00:00:29.690
+click on it brings you back here.
+
+00:00:30.152 --> 00:00:31.930
+Meanwhile, the history.
+
+00:00:31.930 --> 00:00:36.411
+Twice a day the Doctor saves the HC3's message counters by
+
+00:00:36.411 --> 00:00:40.584
+itself, on the HC3, so every PC sees the same history.
+
+00:00:41.038 --> 00:00:42.958
+Take a snapshot now is for right
+
+00:00:42.958 --> 00:00:44.878
+before and right after a change.
+
+00:00:45.334 --> 00:00:46.351
+The whole system:
+
+00:00:46.351 --> 00:00:48.682
+messages a day, for the last two weeks.
+
+00:00:48.682 --> 00:00:51.969
+The yellow dot marks the day the settings were changed.
+
+00:00:52.413 --> 00:00:54.325
+Point at a day for its details.
+
+00:00:54.325 --> 00:00:58.026
+Before the change, about nine and a half thousand messages a
+
+00:00:58.026 --> 00:01:00.925
+day; after it, about seven and a half thousand.
+
+00:01:01.370 --> 00:01:04.636
+Which devices send the most right now, and who switches
+
+00:01:04.636 --> 00:01:07.130
+them, is one click away, on Z-Wave health.
+
+00:01:07.558 --> 00:01:09.258
+Did your settings changes help?
+
+00:01:09.258 --> 00:01:11.067
+lists every device whose settings
+
+00:01:11.067 --> 00:01:12.657
+were changed with the Doctor.
+
+00:01:13.115 --> 00:01:14.249
+The coffee machine:
+
+00:01:14.249 --> 00:01:17.173
+over two thousand three hundred messages a day in
+
+00:01:17.173 --> 00:01:19.739
+the week before, about three hundred since.
+
+00:01:19.739 --> 00:01:21.648
+Almost nine out of ten are gone.
+
+00:01:22.092 --> 00:01:24.055
+A click on the row shows its own chart.
+
+00:01:26.199 --> 00:01:26.889
+There it is:
+
+00:01:26.889 --> 00:01:29.249
+from almost two and a half thousand a day
+
+00:01:29.249 --> 00:01:30.918
+to a little over two hundred.
+
+00:01:30.918 --> 00:01:33.623
+The settings change did exactly what it should.
+
+00:01:34.071 --> 00:01:37.325
+Any device can be found by its name, its ID or its
+
+00:01:37.325 --> 00:01:40.450
+node, and the chart can also be drawn as a line.
+
+00:01:40.901 --> 00:01:43.242
+Back to the load of the HC3 itself:
+
+00:01:43.242 --> 00:01:46.319
+how busy its processor is, its memory, and how
+
+00:01:46.319 --> 00:01:48.794
+many events it sends out each minute.
+
+00:01:49.248 --> 00:01:52.036
+The Doctor measures it twice a day by itself.
+
+00:01:52.036 --> 00:01:53.213
+Look at the events:
+
+00:01:53.213 --> 00:01:55.505
+about sixty three a minute before the
+
+00:01:55.505 --> 00:01:57.178
+change, about thirty since.
+
+00:01:57.178 --> 00:01:58.912
+The processor is calmer too.
+
+00:01:59.374 --> 00:02:01.231
+Where did those events come from?
+
+00:02:01.231 --> 00:02:03.314
+Show answers it, for any measurement.
+
+00:02:03.314 --> 00:02:05.396
+Before the change, the coffee machine
+
+00:02:05.396 --> 00:02:07.310
+alone made more than half of them.
+
+00:02:07.768 --> 00:02:10.051
+Our new measurement has finished meanwhile:
+
+00:02:10.051 --> 00:02:12.227
+it is the new row at the top of the list.
+
+00:02:12.696 --> 00:02:13.422
+Its sources:
+
+00:02:13.422 --> 00:02:16.570
+now the dishwasher and the car charger lead, and the
+
+00:02:16.570 --> 00:02:19.416
+coffee machine is no longer among the top five.
+
+00:02:19.877 --> 00:02:22.237
+So Trends answers the question every
+
+00:02:22.237 --> 00:02:24.204
+installer asks after a change:
+
+00:02:24.204 --> 00:02:24.991
+did it help?
+
+00:02:24.991 --> 00:02:26.170
+Here, clearly yes.

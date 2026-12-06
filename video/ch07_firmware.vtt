@@ -1,0 +1,115 @@
+WEBVTT
+
+00:00:03.999 --> 00:00:08.248
+Fibaro devices get their firmware updates from the HC3 itself.
+
+00:00:08.248 --> 00:00:11.264
+For the others, like Shelly, Aeotec or Zooz,
+
+00:00:11.264 --> 00:00:13.663
+the Doctor finds and installs them.
+
+00:00:14.111 --> 00:00:18.673
+Check firmware compares every non-Fibaro device with the SHS
+
+00:00:18.673 --> 00:00:22.475
+firmware catalog, for the HC3's own Z-Wave region.
+
+00:00:22.475 --> 00:00:23.540
+It only reads.
+
+00:00:24.008 --> 00:00:26.461
+Two Shelly devices were installed lately.
+
+00:00:26.461 --> 00:00:29.452
+The hall dimmer has firmware twelve point two; the
+
+00:00:29.452 --> 00:00:31.965
+catalog has twelve point three for Europe.
+
+00:00:32.429 --> 00:00:35.309
+What changes shows the maker's own list of fixes.
+
+00:00:38.020 --> 00:00:40.890
+The other one, the stair light, is up to date.
+
+00:00:40.890 --> 00:00:43.137
+All non-Fibaro devices shows it, and
+
+00:00:43.137 --> 00:00:45.508
+Everything also lists the Fibaro ones.
+
+00:00:45.973 --> 00:00:48.663
+Prepare update downloads the file and checks
+
+00:00:48.663 --> 00:00:50.742
+it against the catalog's checksum.
+
+00:00:50.742 --> 00:00:52.821
+Nothing is sent to the device yet.
+
+00:00:53.281 --> 00:00:56.191
+Update to twelve point three asks first, and says
+
+00:00:56.191 --> 00:00:58.508
+exactly what will happen, step by step.
+
+00:00:58.974 --> 00:00:59.704
+Update now.
+
+00:00:59.704 --> 00:01:02.159
+From here the Doctor works by itself:
+
+00:01:02.159 --> 00:01:04.879
+it saves the node's device IDs, notes its
+
+00:01:04.879 --> 00:01:06.803
+template, and sends the file.
+
+00:01:07.237 --> 00:01:09.400
+Meanwhile other changes in the Doctor
+
+00:01:09.400 --> 00:01:11.329
+wait, so nothing gets in the way.
+
+00:01:11.329 --> 00:01:13.317
+You may still look at other pages.
+
+00:01:18.317 --> 00:01:19.558
+The transfer is done.
+
+00:01:19.558 --> 00:01:22.925
+The device restarts, and then the Doctor reconfigures it.
+
+00:01:27.925 --> 00:01:31.014
+After the reconfigure it gives the HC3 a minute for
+
+00:01:31.014 --> 00:01:33.557
+its own work, then reads the device again.
+
+00:01:38.557 --> 00:01:38.852
+Done:
+
+00:01:38.852 --> 00:01:41.155
+the dimmer runs twelve point three, and
+
+00:01:41.155 --> 00:01:43.339
+every device of the node kept its ID.
+
+00:01:43.339 --> 00:01:46.941
+It had no settings template, so there was none to make again.
+
+00:01:47.390 --> 00:01:49.705
+The same result stays under the device.
+
+00:01:49.705 --> 00:01:52.851
+The record lists every step with its time, for later.
+
+00:01:56.978 --> 00:02:01.057
+So a non-Fibaro device is updated as safely as a Fibaro one:
+
+00:02:01.057 --> 00:02:03.505
+a checked file, every step followed,
+
+00:02:03.505 --> 00:02:05.341
+and nothing left half done.

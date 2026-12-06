@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00:04.011 --> 00:00:07.918
+Device settings checks the settings of every Z-Wave device.
+
+00:00:07.918 --> 00:00:11.429
+It knows each product from the SHS Z-Wave dictionary:
+
+00:00:11.429 --> 00:00:15.403
+the name of every setting, its default, and what is allowed.
+
+00:00:15.851 --> 00:00:19.092
+Check device parameters compares every device with the
+
+00:00:19.092 --> 00:00:22.993
+manufacturer's values, and looks for settings that cause trouble.
+
+00:00:22.993 --> 00:00:24.854
+Loading and checking only read.
+
+00:00:25.324 --> 00:00:28.055
+Here is the coffee machine from the last chapter.
+
+00:00:28.055 --> 00:00:30.785
+Two of its settings make it report far too often.
+
+00:00:31.236 --> 00:00:33.128
+Every warning says what to do.
+
+00:00:33.128 --> 00:00:35.841
+Set to default puts the factory value back.
+
+00:00:35.841 --> 00:00:38.239
+If a value was changed on purpose, say
+
+00:00:38.239 --> 00:00:40.132
+so, and the warning goes away.
+
+00:00:40.604 --> 00:00:42.915
+Click a device to see all its settings:
+
+00:00:42.915 --> 00:00:45.404
+its model, its firmware, and its template.
+
+00:00:45.869 --> 00:00:46.527
+At the top:
+
+00:00:46.527 --> 00:00:49.517
+how many messages it sends a day, and why so many.
+
+00:00:49.979 --> 00:00:53.457
+In the list, every setting that affects traffic is marked.
+
+00:00:53.457 --> 00:00:56.635
+The likely causes are in red, each with a suggestion.
+
+00:00:57.085 --> 00:00:58.557
+Change opens a window.
+
+00:00:58.557 --> 00:01:02.169
+Use the suggestion, and add it to the planned changes.
+
+00:01:02.169 --> 00:01:03.506
+Nothing is sent yet.
+
+00:01:03.961 --> 00:01:05.838
+The same for the reporting interval.
+
+00:01:09.326 --> 00:01:11.412
+When everything is planned, Apply.
+
+00:01:11.412 --> 00:01:14.723
+Its window lists every change before anything is sent.
+
+00:01:15.185 --> 00:01:18.160
+The Home Center sends the new values one by one.
+
+00:01:18.160 --> 00:01:21.072
+A few seconds later, the Doctor reads them back
+
+00:01:21.072 --> 00:01:23.612
+from the device, to be sure they arrived.
+
+00:01:28.612 --> 00:01:29.653
+Both are changed.
+
+00:01:29.653 --> 00:01:32.408
+Whether the coffee machine really sends fewer
+
+00:01:32.408 --> 00:01:35.286
+messages shows on the Trends page, a day later:
+
+00:01:35.286 --> 00:01:37.551
+every change you make is noted there.

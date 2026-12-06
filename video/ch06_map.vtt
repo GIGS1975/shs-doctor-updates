@@ -1,0 +1,106 @@
+WEBVTT
+
+00:00:03.999 --> 00:00:07.072
+The Z-Wave map shows the radio network of the house:
+
+00:00:07.072 --> 00:00:09.908
+every node, and which nodes can hear each other.
+
+00:00:10.370 --> 00:00:14.097
+Load from gateway reads the newest picture from the HC3.
+
+00:00:14.097 --> 00:00:16.693
+The Doctor keeps it on this PC, so next
+
+00:00:16.693 --> 00:00:18.690
+time the map is there at once.
+
+00:00:19.156 --> 00:00:20.846
+Green is the HC3 itself.
+
+00:00:20.846 --> 00:00:23.662
+Blue nodes are fine, a grey one does not
+
+00:00:23.662 --> 00:00:25.985
+answer, and yellow means trouble.
+
+00:00:25.985 --> 00:00:27.604
+Here, node forty three.
+
+00:00:28.062 --> 00:00:30.475
+Pointing at a node lights up the nodes
+
+00:00:30.475 --> 00:00:32.379
+it hears and tells what it is:
+
+00:00:32.379 --> 00:00:33.522
+the terrace light.
+
+00:00:33.522 --> 00:00:36.378
+It has no direct connection to the HC3, and a
+
+00:00:36.378 --> 00:00:38.473
+good part of what it sends fails.
+
+00:00:38.921 --> 00:00:41.626
+A click keeps it, with buttons for the next step:
+
+00:00:41.626 --> 00:00:43.337
+Z-Wave health, or its settings.
+
+00:00:43.802 --> 00:00:46.073
+The block below the map follows the click.
+
+00:00:46.073 --> 00:00:48.183
+The terrace light is in the middle, and
+
+00:00:48.183 --> 00:00:49.967
+around it, the nodes it can hear.
+
+00:00:50.425 --> 00:00:53.259
+The line is its last working route to the HC3:
+
+00:00:53.259 --> 00:00:55.908
+through node forty eight, the garage light.
+
+00:00:56.362 --> 00:00:58.788
+So the garage light carries the whole garden.
+
+00:00:58.788 --> 00:01:00.620
+A click on it makes it the centre:
+
+00:01:00.620 --> 00:01:02.399
+it talks straight to the gateway.
+
+00:01:02.850 --> 00:01:06.542
+Any device can be chosen from the list as well, Zigbee devices
+
+00:01:06.542 --> 00:01:09.698
+too, and Connections has a button that opens it here.
+
+00:01:10.148 --> 00:01:13.783
+The driveway sensor sleeps on its battery, and its messages
+
+00:01:13.783 --> 00:01:17.295
+travel through two other nodes before they reach the HC3.
+
+00:01:17.750 --> 00:01:18.693
+Back on the map:
+
+00:01:18.693 --> 00:01:21.698
+plus and minus zoom in and out, the arrows move it.
+
+00:01:21.698 --> 00:01:23.937
+The mouse wheel and dragging work too.
+
+00:01:30.215 --> 00:01:32.178
+Close puts the map back to pointing.
+
+00:01:33.337 --> 00:01:36.232
+So the map shows at a glance which node is far
+
+00:01:36.232 --> 00:01:38.309
+from the HC3, and who carries it.
+
+00:01:38.309 --> 00:01:40.889
+What to do about it, Z-Wave health tells.

@@ -1,0 +1,127 @@
+WEBVTT
+
+00:00:04.018 --> 00:00:07.930
+Many installers write their automations as EventRunner rules.
+
+00:00:07.930 --> 00:00:10.880
+This page shows the rules of every EventRunner
+
+00:00:10.880 --> 00:00:13.895
+QuickApp, and writes new ones from plain words.
+
+00:00:14.335 --> 00:00:15.960
+Read the HC3 only reads.
+
+00:00:15.960 --> 00:00:18.938
+Each EventRunner QuickApp is listed with its
+
+00:00:18.938 --> 00:00:21.375
+version and the number of its rules.
+
+00:00:21.822 --> 00:00:25.650
+Below, every rule as it is written, with its file and line.
+
+00:00:25.650 --> 00:00:27.207
+The devices are in blue:
+
+00:00:27.207 --> 00:00:29.737
+point at one, and its name and ID show.
+
+00:00:30.189 --> 00:00:33.075
+Rules are short, but not always easy to read.
+
+00:00:33.075 --> 00:00:34.806
+Ask Claude to explain them:
+
+00:00:34.806 --> 00:00:36.281
+you see the cost first.
+
+00:00:36.281 --> 00:00:38.462
+Claude gets only the rules and the
+
+00:00:38.462 --> 00:00:40.642
+names, never the rest of the code.
+
+00:00:41.096 --> 00:00:44.573
+One sentence comes back for every rule, kept on this PC.
+
+00:00:48.475 --> 00:00:49.413
+Now a new rule.
+
+00:00:49.413 --> 00:00:50.726
+First, where it goes.
+
+00:00:50.726 --> 00:00:53.851
+The Doctor never writes into your files by itself.
+
+00:00:54.315 --> 00:00:56.350
+Its own file is the safe choice:
+
+00:00:56.350 --> 00:01:00.291
+EventRunner loads it after main, and each rule in it starts on
+
+00:01:00.291 --> 00:01:03.787
+its own, so a rule that cannot start never stops yours.
+
+00:01:04.255 --> 00:01:06.196
+Write what you want, in your own words.
+
+00:01:11.196 --> 00:01:13.642
+Claude gets your words, the names of your
+
+00:01:13.642 --> 00:01:16.327
+devices, and the rules this QuickApp has now.
+
+00:01:16.327 --> 00:01:17.639
+Again, the cost first.
+
+00:01:18.076 --> 00:01:20.261
+Claude writes two rules, each with its
+
+00:01:20.261 --> 00:01:22.215
+sentence, using your device names.
+
+00:01:26.908 --> 00:01:28.562
+The Doctor checks them too.
+
+00:01:28.562 --> 00:01:31.319
+Here it notes that another rule also switches
+
+00:01:31.319 --> 00:01:33.707
+the terrace light, at half past eleven.
+
+00:01:33.707 --> 00:01:36.892
+You can edit a rule before saving, or throw it away.
+
+00:01:37.346 --> 00:01:37.654
+Save.
+
+00:01:37.654 --> 00:01:41.232
+Before anything is written, EventRunner's own parser reads
+
+00:01:41.232 --> 00:01:44.194
+each rule, in a copy of the QuickApp on this PC.
+
+00:01:44.644 --> 00:01:44.883
+Yes:
+
+00:01:44.883 --> 00:01:48.536
+a backup first, then the rules go into the Doctor's file, the
+
+00:01:48.536 --> 00:01:51.769
+QuickApp restarts, and the Doctor watches its console.
+
+00:01:57.326 --> 00:01:59.431
+EventRunner says both rules started.
+
+00:01:59.431 --> 00:02:02.063
+While it starts, the page waits a few seconds
+
+00:02:02.063 --> 00:02:04.110
+before it lets you change anything.
+
+00:02:04.585 --> 00:02:08.019
+The new rules are in the list now, with their sentences.
+
+00:02:08.019 --> 00:02:11.454
+Doctor's rules only shows just them, to tick and remove.

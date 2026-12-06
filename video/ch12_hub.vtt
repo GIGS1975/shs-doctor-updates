@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:04.006 --> 00:00:07.591
+Every QuickApp with EventLib that listens to the HC3
+
+00:00:07.591 --> 00:00:10.280
+handles every event of the whole house.
+
+00:00:10.280 --> 00:00:13.658
+With the SHS Event Hub, one QuickApp listens, and
+
+00:00:13.658 --> 00:00:16.209
+passes on to each only what it needs.
+
+00:00:16.678 --> 00:00:17.556
+Read the HC3.
+
+00:00:17.556 --> 00:00:20.323
+Here four QuickApps listen by themselves.
+
+00:00:20.323 --> 00:00:22.752
+The Doctor says the Hub is worth it:
+
+00:00:22.752 --> 00:00:24.507
+four listeners become one.
+
+00:00:24.948 --> 00:00:27.965
+These are the four, with the events their code asks for.
+
+00:00:27.965 --> 00:00:30.281
+QuickApps without EventLib are not touched.
+
+00:00:30.741 --> 00:00:33.582
+First, install the Hub, and its Watchdog, which
+
+00:00:33.582 --> 00:00:36.181
+sends a push message if the Hub ever stops.
+
+00:00:36.631 --> 00:00:38.336
+Choose who gets that message.
+
+00:00:38.336 --> 00:00:39.746
+Nothing else is changed.
+
+00:00:40.540 --> 00:00:40.780
+Yes.
+
+00:00:40.780 --> 00:00:43.122
+Both are uploaded as new QuickApps, and
+
+00:00:43.122 --> 00:00:44.743
+their consoles are watched.
+
+00:00:49.743 --> 00:00:52.602
+Now move one QuickApp first, and see that it works.
+
+00:00:56.576 --> 00:00:59.074
+Only its EventLib file is replaced, with
+
+00:00:59.074 --> 00:01:00.760
+the Hub's client behind it.
+
+00:01:00.760 --> 00:01:02.571
+Your own code is not touched.
+
+00:01:03.031 --> 00:01:05.942
+A backup, the save, the restart, its console, and
+
+00:01:05.942 --> 00:01:08.258
+the Hub confirms it knows the QuickApp.
+
+00:01:13.762 --> 00:01:16.975
+It works, so the other three follow, one after the other.
+
+00:01:16.975 --> 00:01:19.117
+The first problem would stop the rest.
+
+00:01:24.117 --> 00:01:26.360
+Now one listener does the work of four.
+
+00:01:26.360 --> 00:01:28.719
+Trends and load keeps this change, so its
+
+00:01:28.719 --> 00:01:30.560
+measurements show what it saved.
+
+00:01:31.569 --> 00:01:34.534
+Each QuickApp on the Hub can be put back to its own
+
+00:01:34.534 --> 00:01:36.860
+listener at any time, the same safe way.

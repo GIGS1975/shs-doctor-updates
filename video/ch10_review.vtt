@@ -1,0 +1,133 @@
+WEBVTT
+
+00:00:03.998 --> 00:00:07.161
+Code review checks the code of every QuickApp and scene:
+
+00:00:07.161 --> 00:00:09.929
+first for free, then, when you want, with Claude.
+
+00:00:10.374 --> 00:00:12.661
+Step one is the free code check.
+
+00:00:12.661 --> 00:00:15.306
+It reads every file with exact rules:
+
+00:00:15.306 --> 00:00:18.808
+devices and variables that do not exist, code the
+
+00:00:18.808 --> 00:00:21.596
+HC3 cannot load, passwords in the code.
+
+00:00:21.596 --> 00:00:22.811
+It costs nothing.
+
+00:00:23.275 --> 00:00:25.047
+Step two lists the QuickApps:
+
+00:00:25.047 --> 00:00:27.002
+to ask Claude, to fix, and done.
+
+00:00:27.002 --> 00:00:29.323
+The heating QuickApp has errors in its
+
+00:00:29.323 --> 00:00:30.912
+console, so let's open it.
+
+00:00:31.357 --> 00:00:33.837
+One QuickApp alone, with its name at the top,
+
+00:00:33.837 --> 00:00:35.986
+and the next step in the line under it.
+
+00:00:36.447 --> 00:00:38.647
+Asking Claude shows the cost first.
+
+00:00:38.647 --> 00:00:39.778
+Show what is sent:
+
+00:00:39.778 --> 00:00:43.173
+the complete code, its libraries only to read, and the
+
+00:00:43.173 --> 00:00:45.876
+errors that really happened in the console.
+
+00:00:46.317 --> 00:00:49.973
+On a customer's system, ask only with the customer's OK.
+
+00:00:49.973 --> 00:00:52.781
+Passwords the Doctor recognises are hidden.
+
+00:00:53.226 --> 00:00:54.570
+Ask Claude to check it.
+
+00:01:01.033 --> 00:01:03.126
+Claude found the cause of the crash:
+
+00:01:03.126 --> 00:01:05.102
+a room whose sensor gives no value
+
+00:01:05.102 --> 00:01:06.788
+stops the whole heating loop.
+
+00:01:06.788 --> 00:01:08.009
+And two improvements.
+
+00:01:08.473 --> 00:01:10.848
+Every solution shows the code now and
+
+00:01:10.848 --> 00:01:12.516
+the new code side by side.
+
+00:01:12.516 --> 00:01:16.046
+The Doctor already checked that each one fits the code.
+
+00:01:16.498 --> 00:01:17.284
+For each one:
+
+00:01:17.284 --> 00:01:20.308
+accept it, edit it, fix it yourself, or ignore it.
+
+00:01:20.308 --> 00:01:21.639
+Here, accept them all.
+
+00:01:22.286 --> 00:01:24.014
+Apply in Fibaro asks first.
+
+00:01:24.014 --> 00:01:26.190
+It can also tidy the code and have
+
+00:01:26.190 --> 00:01:28.046
+Claude comment the functions.
+
+00:01:28.495 --> 00:01:31.968
+Each file is backed up on this PC, saved, and read back.
+
+00:01:31.968 --> 00:01:35.812
+Then the QuickApp restarts and the Doctor watches its console.
+
+00:01:39.977 --> 00:01:42.248
+Saved, and no error after the restart.
+
+00:01:42.248 --> 00:01:44.460
+If something went wrong, Restore puts
+
+00:01:44.460 --> 00:01:46.014
+the code from before back.
+
+00:01:46.461 --> 00:01:48.844
+Claude was asked, every solution is
+
+00:01:48.844 --> 00:01:50.818
+in, and the console is clean:
+
+00:01:50.818 --> 00:01:53.608
+the QuickApp gets the SHS Approved stamp.
+
+00:01:54.062 --> 00:01:57.235
+Back in the list, it is under Done, with its stamp.
+
+00:01:57.235 --> 00:01:59.474
+The stamp goes away by itself if the
+
+00:01:59.474 --> 00:02:01.465
+code changes or new errors come.

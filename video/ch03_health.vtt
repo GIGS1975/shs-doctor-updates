@@ -1,0 +1,112 @@
+WEBVTT
+
+00:00:04.009 --> 00:00:07.795
+Z-Wave health checks the whole Z-Wave network in one go.
+
+00:00:07.795 --> 00:00:08.741
+It only reads:
+
+00:00:08.741 --> 00:00:10.025
+nothing is changed.
+
+00:00:10.471 --> 00:00:12.229
+A few seconds later, you see every
+
+00:00:12.229 --> 00:00:13.884
+node, and what is wrong with it.
+
+00:00:14.338 --> 00:00:17.261
+A dead device is always shown at the top, in red.
+
+00:00:17.716 --> 00:00:19.890
+Below, each row is a device, with a
+
+00:00:19.890 --> 00:00:21.691
+short label for each finding.
+
+00:00:21.691 --> 00:00:24.052
+Point at a label to see what it means.
+
+00:00:24.496 --> 00:00:27.161
+Here, three garden devices reach the Home Center
+
+00:00:27.161 --> 00:00:29.659
+through another device, and that one is dead.
+
+00:00:30.110 --> 00:00:31.913
+The button under the finding jumps
+
+00:00:31.913 --> 00:00:33.929
+straight to the device that causes it.
+
+00:00:34.375 --> 00:00:35.687
+It is the garage light:
+
+00:00:35.687 --> 00:00:36.885
+it stopped answering.
+
+00:00:36.885 --> 00:00:39.452
+Check its power first, then press Wake it up.
+
+00:00:39.880 --> 00:00:41.700
+Every fix opens a window first.
+
+00:00:41.700 --> 00:00:44.166
+It says what will happen, and exactly what
+
+00:00:44.166 --> 00:00:46.045
+will be sent to the Home Center.
+
+00:00:46.496 --> 00:00:47.648
+Confirm sends it.
+
+00:00:49.460 --> 00:00:51.572
+Show all devices brings the list back.
+
+00:00:52.041 --> 00:00:54.368
+The driveway sensor runs on a battery.
+
+00:00:54.368 --> 00:00:57.307
+It wakes every ten minutes instead of every four
+
+00:00:57.307 --> 00:00:59.572
+hours, so its battery is already low.
+
+00:01:00.021 --> 00:01:02.901
+Fix wake-up offers the manufacturer's default.
+
+00:01:04.924 --> 00:01:07.939
+A sleeping device takes it the next time it wakes up.
+
+00:01:07.939 --> 00:01:09.987
+Until then, the Home Center keeps it
+
+00:01:09.987 --> 00:01:12.092
+waiting, and the Doctor tells you so.
+
+00:01:12.528 --> 00:01:13.697
+Run the check again:
+
+00:01:13.697 --> 00:01:16.035
+the garage light answers, and the garden
+
+00:01:16.035 --> 00:01:18.139
+devices reach the Home Center again.
+
+00:01:20.412 --> 00:01:22.561
+Further down are the busiest nodes.
+
+00:01:22.561 --> 00:01:25.138
+The coffee machine sends over two thousand
+
+00:01:25.138 --> 00:01:27.409
+messages a day, nearly all by itself.
+
+00:01:27.870 --> 00:01:29.992
+That slows down the whole network.
+
+00:01:29.992 --> 00:01:32.800
+Its own settings decide how often it reports.
+
+00:01:32.800 --> 00:01:36.169
+That is the Device settings page, in the next chapter.

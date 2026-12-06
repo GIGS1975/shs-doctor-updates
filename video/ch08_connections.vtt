@@ -1,0 +1,115 @@
+WEBVTT
+
+00:00:04.018 --> 00:00:06.689
+Connections shows what is connected to what:
+
+00:00:06.689 --> 00:00:08.631
+which scenes and QuickApps use a
+
+00:00:08.631 --> 00:00:10.695
+device, a variable, or each other.
+
+00:00:11.158 --> 00:00:14.106
+Read the HC3 reads every scene and QuickApp.
+
+00:00:14.106 --> 00:00:16.786
+It reads their code as code, so comments
+
+00:00:16.786 --> 00:00:18.796
+and plain numbers don't count.
+
+00:00:18.796 --> 00:00:19.734
+It only reads.
+
+00:00:20.197 --> 00:00:22.353
+First, the devices that more than one
+
+00:00:22.353 --> 00:00:23.926
+scene or QuickApp switches.
+
+00:00:23.926 --> 00:00:25.850
+They can work against each other.
+
+00:00:26.282 --> 00:00:27.508
+Here, the hall light:
+
+00:00:27.508 --> 00:00:30.252
+the Good night scene turns it off, and the Hall
+
+00:00:30.252 --> 00:00:32.937
+lights QuickApp turns it on and off by motion.
+
+00:00:32.937 --> 00:00:34.922
+Fine, as long as they don't fight.
+
+00:00:35.378 --> 00:00:38.944
+To see everything about one thing, find it at the top:
+
+00:00:38.944 --> 00:00:41.188
+a device, a QuickApp, a scene or a
+
+00:00:41.188 --> 00:00:43.037
+variable, also by an old ID.
+
+00:00:43.483 --> 00:00:45.887
+Used by counts the places for certain:
+
+00:00:45.887 --> 00:00:47.595
+one scene and one QuickApp.
+
+00:00:47.595 --> 00:00:50.758
+Each with its file, its line, and the code itself.
+
+00:00:51.210 --> 00:00:54.517
+Open on Code review leads straight to the QuickApp's code.
+
+00:00:54.968 --> 00:00:58.197
+For a scene or a QuickApp it also shows what it uses.
+
+00:00:58.197 --> 00:01:00.939
+The Good night scene switches off the lights,
+
+00:01:00.939 --> 00:01:03.437
+closes the blinds, and writes a variable.
+
+00:01:03.896 --> 00:01:05.806
+And it calls the Hall lights QuickApp,
+
+00:01:05.806 --> 00:01:07.565
+handing it the night lamp's number.
+
+00:01:08.015 --> 00:01:11.597
+The Doctor follows such a number into the QuickApp's method.
+
+00:01:11.597 --> 00:01:14.463
+This block lists every device switched that way:
+
+00:01:14.463 --> 00:01:17.508
+who asks, which method switches it, and the device.
+
+00:01:17.970 --> 00:01:21.237
+A global variable shows who reads it and who writes it.
+
+00:01:21.237 --> 00:01:21.831
+Home mode:
+
+00:01:21.831 --> 00:01:24.089
+the heating QuickApp reads it, and the
+
+00:01:24.089 --> 00:01:25.693
+Leaving home scene sets it.
+
+00:01:27.558 --> 00:01:31.103
+And after a reconfigure, when devices get new IDs, ID
+
+00:01:31.103 --> 00:01:34.782
+changes shows where an old ID is still used, so nothing
+
+00:01:34.782 --> 00:01:37.457
+keeps pointing at a device that is gone.
+
+00:01:37.917 --> 00:01:41.105
+So before you remove, rename or reconfigure a device,
+
+00:01:41.105 --> 00:01:43.570
+Connections tells you what depends on it.
